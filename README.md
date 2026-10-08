@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on web3 tech with cybersec & blockchain.<br>👯 I’m looking to collaborate on ....<br>🤝 I’m looking for help with....<br>🌱 I’m currently learning .. <br>💬 Ask me about<br>
+🔭 I’m currently working on MERN ,ai-ml , web3 tech with cybersec & blockchain.<br>👯 I’m looking to collaborate on ....<br>🤝 I’m looking for help with....<br>🌱 I’m currently learning .. <br>💬 Ask me about<br>
 
 
 ## 🌐 Socials:
