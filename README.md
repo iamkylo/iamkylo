@@ -1,27 +1,30 @@
-# 💫 About Me:
-🔭 I’m currently working on MERN ,ai-ml , web3 tech with cybersec & blockchain.<br>👯 I’m looking to collaborate on ....<br>🤝 I’m looking for help with....<br>🌱 I’m currently learning .. <br>💬 Ask me about<br>
+# Hi, I'm Kaushik 👋
 
+Computer Science student at IIIT Bhubaneswar (class of 2027). I build full-stack and AI systems, from LLM memory to federated learning, and I contribute fixes to open source.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_volcheck_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaushik-kumar-sahoo-a20a1928b) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sahookaushik1797@gmail.com) 
+[Portfolio](https://kaushik-sahoo.is-a.dev) · [LinkedIn](https://www.linkedin.com/in/kaushik-kumar-sahoo-a20a1928b) · [Email](mailto:sahookaushik1797@gmail.com)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=flat&logo=solidity&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=flat&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=flat&logo=angularjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=flat&logo=expo&logoColor=#D04A37) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![Metero JS](https://img.shields.io/badge/meteorjs-%23d74c4c.svg?style=flat&logo=meteor&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat&logo=nodemon&logoColor=%BBDEAD) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=flat&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=flat&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=flat&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=flat&logo=remix&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=flat&logo=web3.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat&logo=githubactions&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=flat&logo=opensea&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=iamkylo&theme=merko&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=iamkylo&theme=merko&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=iamkylo&theme=merko&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Open source
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=iamkylo&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+**[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** · Contributor
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+- Found, reported and fixed a bug where threads could share one temporary file when saving auth data, and added a regression test ([#1202](https://github.com/microsoft/FreeHand/pull/1202), merged).
+- [All my merged pull requests](https://github.com/microsoft/FreeHand/pulls?q=is%3Apr+author%3Aiamkylo+is%3Amerged)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=iamkylo&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Projects
 
----
-[![](https://visitcount.itsvg.in/api?id=iamkylo&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[Mnemosyne](https://github.com/iamkylo/Mnemosyne)** ([video](https://youtu.be/YwkY_AjPkGQ)) | Gives LLM chats a persistent memory, using hybrid vector and keyword search | FastAPI, PostgreSQL, Qdrant, Redis, Docker |
+| **[FedMint](https://github.com/iamkylo/FedMint)** ([demo](https://fedmint-frontend.vercel.app)) | Trains models across simulated hospitals without sharing raw data, and rewards contributions on-chain | Flower, Opacus, FastAPI, React, Solidity |
+| **[Mirova](https://github.com/iamkylo/Mirova)** ([demo](https://mirova-eta.vercel.app)) | A digital whiteboard that turns rough sketches into editable diagrams | React, Express, HTML Canvas, vision LLM |
+| **[Nova.ai](https://github.com/iamkylo/Nova.ai)** | Checks client requests against a signed scope of work to spot unpaid extra work | Next.js, TypeScript, Amazon Bedrock, S3, DynamoDB |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Skills
+
+- **Languages:** Python, TypeScript, JavaScript, C++, Solidity
+- **Backend:** FastAPI, Node.js, Express, REST APIs
+- **Frontend:** React, Next.js, Tailwind CSS
+- **AI / ML:** RAG, LLM integration, PyTorch, scikit-learn, federated learning
+- **Data:** PostgreSQL, Redis, Qdrant, MongoDB, Firebase
+- **Cloud and tools:** Docker, AWS, GitHub Actions, Vercel, Git
