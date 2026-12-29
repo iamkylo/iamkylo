@@ -15,11 +15,44 @@
 
 ## Open source
 
-### Why do two threads share one file?
+Four fixes merged into [microsoft/FreeHand](https://github.com/microsoft/FreeHand). I reported each bug, fixed it and added a regression test.<br>
+<sub>Swipe or scroll sideways to see all four →</sub>
 
-<img src="assets/freehand.svg" width="100%" alt="Before: two threads write to the same temporary file and collide. After: each thread has its own file.">
-
-In [microsoft/FreeHand](https://github.com/microsoft/FreeHand), threads could overwrite each other's temporary file while saving auth data. I reported the bug, fixed it and added a regression test. **Merged in [#1202](https://github.com/microsoft/FreeHand/pull/1202).**
+<!-- GitHub shrinks images inside tables. The &emsp; line keeps every card 560px wide so the row scrolls. -->
+<table><tr>
+<td nowrap valign="top" width="560">
+<h3>Why do two threads share one file?</h3>
+<a href="https://github.com/microsoft/FreeHand/pull/1202"><img src="assets/freehand.svg" width="560" alt="Before: two threads write to the same temporary file and collide. After: each thread has its own file."></a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;<br>
+Threads could overwrite each other's temporary file while saving auth data.<br>
+Now each thread writes to its own file.<br><br>
+<b>Merged in <a href="https://github.com/microsoft/FreeHand/pull/1202">#1202</a></b>
+</td>
+<td nowrap valign="top" width="560">
+<h3>Why does undo crash the session?</h3>
+<a href="https://github.com/microsoft/FreeHand/pull/1199"><img src="assets/freehand-undo.svg" width="560" alt="Before: a snapshot error in /undo crashes the session. After: the error is reported and the checkpoint is kept."></a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;<br>
+A failed or corrupt snapshot made <code>/undo</code> crash the terminal session.<br>
+Now it shows the error and keeps the checkpoint.<br><br>
+<b>Merged in <a href="https://github.com/microsoft/FreeHand/pull/1199">#1199</a></b>
+</td>
+<td nowrap valign="top" width="560">
+<h3>Who closed my new terminal?</h3>
+<a href="https://github.com/microsoft/FreeHand/pull/1257"><img src="assets/freehand-daemon.svg" width="560" alt="Before: a shutdown request stops the daemon while a new terminal runs. After: the daemon refuses with 409 and keeps running."></a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;<br>
+A terminal that opened just before a daemon shutdown was killed.<br>
+Now the daemon shuts down only if it is idle.<br><br>
+<b>Merged in <a href="https://github.com/microsoft/FreeHand/pull/1257">#1257</a></b>
+</td>
+<td nowrap valign="top" width="560">
+<h3>Why retry a request that can't fit?</h3>
+<a href="https://github.com/microsoft/FreeHand/pull/1259"><img src="assets/freehand-retry.svg" width="560" alt="Before: a request that is too long is sent three times. After: it is sent once and stops."></a><br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;<br>
+Context-overflow errors were retried when the server sent <code>Retry-After</code>.<br>
+Now they stop after the first attempt.<br><br>
+<b>Merged in <a href="https://github.com/microsoft/FreeHand/pull/1259">#1259</a></b>
+</td>
+</tr></table>
 
 ## Projects
 
