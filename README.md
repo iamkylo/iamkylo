@@ -15,7 +15,7 @@
 
 ## Open source
 
-Four fixes merged into [microsoft/FreeHand](https://github.com/microsoft/FreeHand). I reported each bug, fixed it and added a regression test.<br>
+Five fixes merged into [microsoft/FreeHand](https://github.com/microsoft/FreeHand). I reported each bug, fixed it and added a regression test.<br>
 <sub>Swipe or scroll sideways to see all four →</sub>
 
 <!-- GitHub shrinks images inside tables. The &emsp; line keeps every card 560px wide so the row scrolls. -->
